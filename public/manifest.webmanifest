@@ -1,0 +1,20 @@
+
+{
+  "name": "Forex AI Signal Scanner",
+  "short_name": "Forex Scanner",
+  "description": "TradingView multi-timeframe forex signal scanner",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b100e",
+  "theme_color": "#101914",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
