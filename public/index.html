@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101914">
+  <meta name="description" content="TradingView-powered multi-timeframe forex signal scanner">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Forex AI Signal Scanner</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">FX</div>
+    <div class="brand"><strong>FOREX AI SCANNER</strong><span>Multi-timeframe intelligence</span></div>
+    <div class="status"><i></i><span id="connection">CONNECTING</span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">MARKET OVERVIEW</p>
+        <h1>Find the strongest setups.</h1>
+        <p class="muted">TradingView alerts · Adaptive strategy selection · Signals only</p>
+      </div>
+      <button id="refresh" class="outline">↻ Refresh</button>
+    </section>
+
+    <section class="stats">
+      <article class="stat"><span>BULLISH PAIRS</span><b id="bullish">—</b></article>
+      <article class="stat"><span>BEARISH PAIRS</span><b id="bearish">—</b></article>
+      <article class="stat"><span>STRONGEST</span><b id="strongest">—</b></article>
+      <article class="stat"><span>ACTIVE SIGNALS</span><b id="active">0</b></article>
+    </section>
+
+    <section class="section-head">
+      <div><p class="eyebrow">AUTOMATIC RANKING</p><h2>Signal board</h2></div>
+      <select id="filter" aria-label="Filter signals">
+        <option value="ALL">All signals</option>
+        <option value="BUY">BUY only</option>
+        <option value="SELL">SELL only</option>
+        <option value="WAIT">WAIT only</option>
+      </select>
+    </section>
+
+    <div class="rank-row">
+      <button class="rank active" data-sort="strongest">Strongest first</button>
+      <button class="rank" data-sort="weakest">Weakest first</button>
+      <span id="updated" class="muted small">Waiting for TradingView alerts</span>
+    </div>
+
+    <section id="signals" class="signals">
+      <div class="empty">
+        <div class="empty-icon">⌁</div>
+        <h3>No TradingView signals received yet</h3>
+        <p>Connect a TradingView alert to this app. Real signals will appear here automatically. No sample prices or fabricated signals are shown.</p>
+      </div>
+    </section>
+
+    <section class="how">
+      <p class="eyebrow">ANALYSIS FRAMEWORK</p>
+      <h2>Higher timeframe → lower timeframe</h2>
+      <div class="steps">
+        <div><b>4H</b><span>Trend & direction</span></div>
+        <div><b>1H</b><span>Structure & liquidity</span></div>
+        <div><b>15M</b><span>Market regime & strategy</span></div>
+        <div><b>5M</b><span>Entry confirmation</span></div>
+      </div>
+      <p class="muted small">The scanner can select trend continuation, pullback, breakout or range-reversal logic. If confirmations conflict, the correct output is WAIT.</p>
+    </section>
+
+    <section class="footnote">
+      <b>Demo / educational tool.</b> Scores are rule-based confluence scores, not win probabilities. Signals are not financial advice. Check spread, position size and risk before considering any trade. This app never places orders.
+    </section>
+  </main>
+
+  <nav class="bottom">
+    <span class="selected">⌂ <small>Scanner</small></span>
+    <span>◷ <small>History</small></span>
+    <span>⚙ <small>Settings</small></span>
+  </nav>
+
+  <script src="/app.js"></script>
+</body>
+</html>
+  
